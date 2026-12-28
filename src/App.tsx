@@ -5,7 +5,6 @@ import {
   Timer,
   Calendar,
   CloudSun,
-  Hourglass,
   BrainCircuit,
   Volume2,
   VolumeX,
@@ -30,7 +29,6 @@ import { FocusTimer } from './components/FocusTimer';
 import { AlarmClock } from './components/AlarmClock';
 import { EventCountdown } from './components/EventCountdown';
 import { VisualSkyClock } from './components/VisualSkyClock';
-import { HistoryTimeline } from './components/HistoryTimeline';
 import { TimeQuiz } from './components/TimeQuiz';
 import { AboutSection } from './components/AboutSection';
 import { PWAInstallButton } from './components/PWAInstallButton';
@@ -169,12 +167,6 @@ export default function App() {
               Visual Sky
             </button>
             <button
-              onClick={() => scrollToSection('history')}
-              className="hover:text-white transition-colors whitespace-nowrap shrink-0"
-            >
-              History
-            </button>
-            <button
               onClick={() => scrollToSection('about')}
               className="hover:text-indigo-300 transition-colors whitespace-nowrap shrink-0 font-semibold"
             >
@@ -257,12 +249,6 @@ export default function App() {
               className="p-3 text-left rounded-xl bg-[#12182c] text-white hover:text-sky-300"
             >
               ☀️ Celestial Visual Sky Clock
-            </button>
-            <button
-              onClick={() => scrollToSection('history')}
-              className="p-3 text-left rounded-xl bg-[#12182c] text-white hover:text-sky-300"
-            >
-              🏛️ History of Timekeeping
             </button>
             <button
               onClick={() => scrollToSection('about')}
@@ -385,12 +371,6 @@ export default function App() {
                 <CloudSun className="w-3.5 h-3.5 text-amber-400" /> Visual Sky
               </button>
               <button
-                onClick={() => scrollToSection('history')}
-                className="px-4 py-2 rounded-xl text-xs font-medium bg-[#141a2e] hover:bg-[#1a223c] text-slate-200 border border-slate-700 transition flex items-center gap-1.5"
-              >
-                <Hourglass className="w-3.5 h-3.5 text-rose-400" /> History Museum
-              </button>
-              <button
                 onClick={() => scrollToSection('about')}
                 className="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 transition flex items-center gap-1.5"
               >
@@ -433,12 +413,7 @@ export default function App() {
             <VisualSkyClock />
           </section>
 
-          {/* SECTION 7: HISTORY OF TIME MUSEUM TIMELINE */}
-          <section id="history" className="scroll-mt-24">
-            <HistoryTimeline />
-          </section>
-
-          {/* SECTION 8: TIME QUIZ */}
+          {/* SECTION 7: TIME QUIZ */}
           <section id="quiz" className="scroll-mt-24">
             <TimeQuiz />
           </section>
