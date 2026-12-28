@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "TimeVerse — Cyber Time & Temporal Playground",
+  "short_name": "TimeVerse",
+  "description": "A Gen Z interactive exploration of time featuring a 3D Earth globe, world clock converter, focus timer, event countdown, dynamic visual sky clock, and history of time.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#09090b",
+  "background_color": "#05050a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

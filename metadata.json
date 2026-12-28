@@ -1,0 +1,6 @@
+{
+  "name": "TimeVerse",
+  "description": "A Gen Z interactive exploration of time featuring a 3D Earth globe, world clock converter, focus timer, event countdown, dynamic visual sky clock, history of timekeeping, 90s soundboard, and pixelated neon cursor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

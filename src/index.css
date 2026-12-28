@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-zen-bg: #0b0f19;
+  --color-zen-surface: #111827;
+  --color-zen-card: #172033;
+  --color-zen-border: #1e293b;
+  --color-celestial-blue: #38bdf8;
+  --color-celestial-indigo: #6366f1;
+  --color-celestial-violet: #818cf8;
+  --color-celestial-emerald: #10b981;
+  --color-celestial-amber: #f59e0b;
+}
+
+/* Smooth, calming scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Subtle, peaceful ambient glass card */
+.glass-card {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.light .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Gentle ambient aura shadows */
+.aura-indigo {
+  box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.25);
+}
+.aura-blue {
+  box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.25);
+}
+.aura-amber {
+  box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.2);
+}
+.aura-emerald {
+  box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.2);
+}
+
+/* Smooth transition defaults */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
