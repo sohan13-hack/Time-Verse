@@ -3,6 +3,8 @@
 > **Harmonizing the Rhythms of Earth, Atoms, and Human Moments**  
 > *Founded & Designed by **Sohan Jana***
 
+🌐 **Live Demo**: [https://time-verse.sohanjana2013.workers.dev](https://time-verse.sohanjana2013.workers.dev)
+
 TimeVerse is a serene, charming web application and spatial exploration of human and planetary time. It bridges physical solar cycles, atomic timekeeping precision, and mindful daily flow into a unified, living experience.
 
 ---
@@ -78,6 +80,8 @@ TimeVerse is a serene, charming web application and spatial exploration of human
 ---
 
 ## 🚀 Getting Started
+
+Experience the live deployment at **[https://time-verse.sohanjana2013.workers.dev](https://time-verse.sohanjana2013.workers.dev)**
 
 ### Prerequisites
 
