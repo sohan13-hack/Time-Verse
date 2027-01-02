@@ -37,6 +37,7 @@ export default function App() {
   const [isDarkMode, setIsDarkMode] = useState(true);
   const [isMuted, setIsMuted] = useState(soundEngine.getIsMuted());
   const [showSoundboard, setShowSoundboard] = useState(false);
+  const [showLicense, setShowLicense] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // Live Local Time for Hero
@@ -110,6 +111,62 @@ export default function App() {
           isMuted={isMuted}
           onToggleMute={toggleMute}
         />
+
+        {/* MIT License Modal */}
+        {showLicense && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-in fade-in duration-200"
+            onClick={() => setShowLicense(false)}
+          >
+            <div
+              className="relative w-full max-w-lg bg-[#0f1426] border border-slate-700 rounded-3xl shadow-2xl p-6 sm:p-7 text-slate-100"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-center justify-between pb-4 border-b border-slate-800">
+                <div>
+                  <h2 className="text-base font-semibold font-display text-white tracking-tight">
+                    MIT License
+                  </h2>
+                  <p className="text-xs text-slate-400 mt-0.5">
+                    Copyright (c) 2027 Sohan Jana · Open-Source Software
+                  </p>
+                </div>
+                <button
+                  onClick={() => {
+                    soundEngine.playClick();
+                    setShowLicense(false);
+                  }}
+                  className="px-2.5 py-1 text-xs text-slate-400 hover:text-white bg-slate-800/80 hover:bg-slate-700 rounded-lg transition"
+                >
+                  Close
+                </button>
+              </div>
+              <pre className="mt-4 max-h-80 overflow-y-auto whitespace-pre-wrap text-xs font-mono text-slate-300 leading-relaxed bg-[#0a0e1b] p-4 rounded-2xl border border-slate-800">
+{`MIT License
+
+Copyright (c) 2027 Sohan Jana
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.`}
+              </pre>
+            </div>
+          </div>
+        )}
 
         {/* TOP NAVIGATION BAR */}
         <header
@@ -462,7 +519,17 @@ export default function App() {
                 Zen Acoustics
               </button>
               <span>·</span>
-              <span>SI Atomic & Astronomical Grounding</span>
+              <button
+                onClick={() => {
+                  soundEngine.playClick();
+                  setShowLicense(true);
+                }}
+                className="hover:text-emerald-300 transition"
+              >
+                MIT License
+              </button>
+              <span>·</span>
+              <span>© 2027 Sohan Jana</span>
             </div>
           </div>
         </footer>

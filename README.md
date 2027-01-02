@@ -168,4 +168,4 @@ Experience the live deployment at **[https://time-verse.sohanjana2013.workers.de
 
 ## 📄 License
 
-This project is open-source and available under the [Apache-2.0 License](LICENSE).
+This project is open-source and available under the [MIT License](LICENSE).
